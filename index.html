@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Portfolio Website</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    
+
+    <!-- box icons -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+  <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    
+    <!-- custom css -->
+    <link rel="stylesheet" href="css/style.css" />
+
+   
+  </head>
+
+  <body>
+
+     <!-- Background Particles -->
+  <div id="particles-js"></div>
+
+
+    <!-- header design -->
+    <header class="header">
+      <a href="#" class="logo">Portfolio</a>
+
+      <i class="fa-solid fa-bars" id="menu-icon"></i>
+      <!-- <i class='bxr  bx-menu' id="menu-icon"></i>  -->
+      <nav class="navbar">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#skills">Skills</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+
+      </nav>
+    </header>
+    <!-- home section design -->
+
+    <section class="home" id="home">
+      <div class="home-content">
+        <h3>Hello, It's Me</h3>
+        <h1>Mohamed Hasan</h1>
+        <h3>And I'm a <span class="multiple-text"></span></h3>
+        <p>I'm a Frontend Developer who loves creating modern, responsive, and user-friendly websites.  
+            With skills in HTML, CSS, JavaScript, and Angular, I bring ideas to life on the web.  
+            Always learning, always building.</p>
+
+          <div class="social-media">
+          <a href="https://www.facebook.com/share/19KTH2z66A/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://x.com/Mohamme81844476?t=5EgQ_K6R0ehS45fG0C-iRA&s=08 " target="_blank"><i class="fa-brands fa-twitter"></i></a>
+          <a href="https://github.com/realmohamedd" target="_blank"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/mohammed-hassan-albagory-248b3b233/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+        <a  id="downloadCV"  class="btn">Download CV</a>
+      </div>
+      
+
+      <div class="home-img">
+        <img src="images/home.jpg" alt="home-img">
+      </div>
+    </section>
+    <!-- about section design -->
+
+    <section class="about" id="about">
+      <div class="about-img">
+        <img src="images/home.jpg" alt="about image">
+        <span class="circle-spin"></span>
+      </div>
+
+      <div class="about-content">
+        <h2 class="heading">About <span>Me</span></h2>
+        <h3>Frontend Developer!</h3>
+        <p>
+          I'm a Frontend Developer who enjoys turning creative ideas into interactive and responsive websites. 
+          With a strong focus on clean design and smooth user experiences, I aim to bring both functionality 
+          and beauty together. Always curious and eager to learn, I keep exploring new technologies to grow and improve my work.
+        </p>
+        <div class="btn-box_btns">
+          <a href="#skills" class="btn">Read More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- services section design -->
+
+    <section class="services" id="services">
+      <h2 class="heading">Our <span>Services</span></h2>
+      <div class="services-container">
+        <div class="services-box">
+           <i class="fas fa-pencil-ruler"></i>
+          <h3>UI/UX Design</h3>
+           <p>
+          I design clean and intuitive user interfaces with a focus on delivering smooth,
+          engaging, and user-friendly experiences.
+          </p>
+          <a href="#portfolio" class = "btn">Read More</a>
+        </div>
+
+        <div class="services-box">
+          <i class="fas fa-code"></i>
+          <h3>Web Development</h3>
+         <p>
+          I build modern, responsive, and scalable websites using the latest frontend
+          technologies to ensure high performance and usability.
+          </p>
+          <a href="#portfolio" class = "btn">Read More</a>
+        </div>
+
+        <div class="services-box">
+         <i class="fas fa-magic"></i>
+          <h3>Web Animations & Interactions</h3>
+          <p>
+          I bring websites to life with smooth animations, transitions, and interactive 
+          elements that create memorable user experiences.
+          </p>
+          <a href="#portfolio" class = "btn">Read More</a>
+        </div>
+
+        <div class="services-box">
+           <i class="fas fa-tachometer-alt"></i>
+           <h3>Performance & Accessibility</h3>
+         <p>
+          I optimize websites for speed and accessibility, ensuring they load quickly 
+          and are usable by everyone, including people with disabilities.
+          </p>
+          <a href="#portfolio" class = "btn">Read More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section design -->
+
+    <section class="skills" id="skills">
+      <h2 class="heading">My <span>Skills</span></h2>
+
+     
+      <div class="skills-container">
+        <div class="core">
+          <h3>Frontend Core</h3>
+          <div class="core-row">
+            <span data-tooltip="Markup Language"><i class="fa-brands fa-html5"></i> HTML</span>
+            <span data-tooltip="Styling (CSS & SCSS)"><i class="fa-brands fa-css3-alt"></i> CSS</span>
+            <span data-tooltip="JavaScript ES6+"><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span data-tooltip="Angular Framework"><i class="fa-brands fa-angular"></i> Angular</span>
+            <span data-tooltip="Strong typing with TS"><i class="fa-solid fa-code"></i> TypeScript</span>
+          </div>
+        </div>
+
+        <div class="orbit orbit-1">
+          <span data-tooltip="Reactive Programming"><i class="fa-solid fa-stream"></i> RxJS</span>
+          <span data-tooltip="UI Components"><i class="fa-solid fa-layer-group"></i> Angular Material</span>
+        </div>
+
+        <div class="orbit orbit-2">
+          <span data-tooltip="Design Principles"><i class="fa-solid fa-palette"></i> UI/UX</span>
+          <span data-tooltip="Flexible Layouts"><i class="fa-solid fa-mobile-screen"></i> Responsive</span>
+          <span data-tooltip="Accessibility Standards"><i class="fa-solid fa-universal-access"></i> Accessibility</span>
+        </div>
+
+        <div class="orbit orbit-3">
+          <span data-tooltip="State Management"><i class="fa-solid fa-database"></i> NgRx</span>
+          <span data-tooltip="Version Control"><i class="fa-brands fa-git-alt"></i> Git</span>
+          <span data-tooltip="Testing Tools"><i class="fa-solid fa-vial"></i> Testing</span>
+          <span data-tooltip="Web Optimization"><i class="fa-solid fa-gauge-high"></i> Performance</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- portfolio section design -->
+    <section class="portfolio" id="portfolio">
+      <h2 class="heading">Latest <span>Projects</span></h2>
+
+      <div class="portfolio-container">
+        <!-- Card 1 -->
+        <div class="portfolio-card delay-1" data-tilt>
+          <img src="images/portfolio1.jpg" alt="Project 1">
+          <div class="portfolio-layer">
+            <h4>Crud System using JS </h4>
+            <p>CRUD app to Create, Read, Update, and Delete data seamlessly.</p>
+            <a href="https://realmohamedd.github.io/CRUD/" target="_blank" class="btn">Live Demo</a>
+            <a href="https://github.com/realmohamedd/CRUD" target="_blank" class="btn">GitHub</a>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="portfolio-card delay-2" data-tilt>
+          <img src="images/portfolio2.jpg" alt="Project 2">
+          <div class="portfolio-layer">
+            <h4>Weather App</h4>
+            <p>Fetch and display real-time weather data via public API.</p>
+            <a href="https://realmohamedd.github.io/Weather-APP/" target="_blank" class="btn">Live Demo</a>
+            <a href="https://github.com/realmohamedd/Weather-APP" target="_blank" class="btn">GitHub</a>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="portfolio-card delay-3" data-tilt>
+          <img src="images/portfolio3.jpg" alt="Project 3">
+          <div class="portfolio-layer">
+            <h4>E-commerce</h4>
+            <p>Shopping cart, checkout, and Stripe integration.</p>
+            <a href="https://my-ecommapp.netlify.app/login" target="_blank" class="btn">Live Demo</a>
+            <a href="https://github.com/realmohamedd/eCommerce" target="_blank" class="btn">GitHub</a>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="portfolio-card delay-4" data-tilt>
+          <img src="images/portfolio4.jpg" alt="Project 4">
+          <div class="portfolio-layer">
+            <h4>Yummy-APP</h4>
+            <p>Built a modern recipes app using external API with search and category filtering.</p>
+            <a href="https://realmohamedd.github.io/Yummy-APP/" target="_blank" class="btn">Live Demo</a>
+            <a href="https://github.com/realmohamedd/Yummy-APP" target="_blank" class="btn">GitHub</a>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="portfolio-card delay-5" data-tilt>
+          <img src="images/portfolio5.jpg" alt="Project 5">
+          <div class="portfolio-layer">
+            <h4>Transaction Dashboard</h4>
+            <p>Fetch and display customer & transaction data with interactive charts.</p>
+            <a href="https://realmohamedd.github.io/MyAngularAPP/" target="_blank" class="btn">Live Demo</a>
+            <a href="https://github.com/realmohamedd/MyAngularAPP" target="_blank" class="btn">GitHub</a>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="portfolio-card delay-6" data-tilt>
+          <img src="images/portfolio6.jpg" alt="Project 6">
+          <div class="portfolio-layer">
+            <h4>Creative Daniels</h4>
+            <p>Built a responsive portfolio showcasing UI/UX, web development, and branding.</p>
+            <a href="https://realmohamedd.github.io/Daniels-Website/" target="_blank" class="btn">Live Demo</a>
+            <a href="https://github.com/realmohamedd/Daniels-Website" target="_blank" class="btn">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- contact section design -->
+<section class="contact" id="contact">
+  <h2 class="heading">Get In <span>Touch</span></h2>
+
+  <div class="contact-container">
+    <!-- Left: Contact Cards -->
+    <div class="contact-cards">
+      <div class="card">
+        <div class="icon"><i class="fas fa-envelope"></i></div>
+        <h3>Email</h3>
+        <p>mohammedelbagory48@gmail.com</p>
+         <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mohammedelbagory48@gmail.com" target="_blank">
+    Send via Gmail
+  </a>
+      </div>
+      <div class="card">
+        <div class="icon"><i class="fab fa-linkedin"></i></div>
+        <h3>LinkedIn</h3>
+        <p>Mohamed Hasan</p>
+        <a href="https://www.linkedin.com/in/mohammed-hassan-albagory-248b3b233/" target="_blank">Connect on LinkedIn</a>
+      </div>
+      <div class="card">
+        <div class="icon"><i class="fab fa-whatsapp"></i></div>
+        <h3>WhatsApp</h3>
+        <p>+20 10305 *** ***</p>
+         <a href="https://wa.me/201030511216" target="_blank">Chat on WhatsApp</a>
+      </div>
+    </div>
+
+    <!-- Right: Form -->
+    <form action="#">
+      <div class="input-box">
+        <div class="input-field">
+          <i class="fas fa-user"></i>
+          <input type="text" placeholder="Your Full Name" required>
+        </div>
+        <div class="input-field">
+          <i class="fas fa-envelope"></i>
+          <input type="email" placeholder="Your Email" required>
+        </div>
+      </div>
+
+      <div class="textarea-field">
+        <i class="fas fa-comment"></i>
+        <textarea cols="30" rows="30" placeholder="Your Message" required></textarea>
+      </div>
+
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </div>
+</section>
+
+
+    <!-- footer design -->
+
+    <div class="footer">
+      <div class="footer-text">
+        <p>Copyright &copy; 2025 by Mohamed | All Rights Reserved.</p>
+      </div>
+      <div class="footer-iconTop">
+        <a href="#"><i class="fa-solid fa-arrow-up"></i></a>
+      </div>
+    </div>
+    <!-- Portfolio Section -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.2/vanilla-tilt.min.js"></script>
+<!-- Particles.js -->
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+<script>
+/* Particles */
+particlesJS("particles-js", {
+  "particles": {
+    "number": { "value": 80 },
+    "size": { "value": 3 },
+    "move": { "speed": 2 },
+    "line_linked": { "enable": true, "color": "#00ffff" },
+    "color": { "value": "#ffffff" }
+  }
+});
+
+
+</script>
+    <!-- scroll reveal -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+
+
+    <!-- typed js -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+    <!-- custom js -->
+    <script src="js/index.js"></script>
+  </body>
+</html>
